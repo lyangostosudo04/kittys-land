@@ -1,0 +1,97 @@
+@import url('https://fonts.googleapis.com/css2?family=Cause:wght@100..900&family=Gluten:wght@100..900&family=Nerko+One&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Gluten, sans-serif;
+    background-color: #ffe6f0;
+    color: #5c3a4a;
+}
+
+header {
+    background-color: #ffb6d9;
+    text-align: center;
+    padding: 30px;
+}
+
+header h1 {
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+header p {
+    font-size: 18px;
+}
+
+.banner {
+    background-color: #ffd6eb;
+    text-align: center;
+    padding: 40px 20px;
+    border-radius: 30px;
+}
+
+.banner h2 {
+    font-size: 30px;
+}
+
+.produtos {
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 50px 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    background-color: white;
+    width: 250px;
+    border-radius: 20px;
+    padding: 20px;
+    text-align: center;
+    box-shadow: 0px 4px 10px rgba(0,0,0,0.1);
+    transition: 0.3s;
+}
+
+.card:hover {
+    transform: scale(1.05);
+}
+
+.card img {
+    width: 100%;
+    border-radius: 15px;
+}
+
+.card h3 {
+    margin-top: 15px;
+    margin-bottom: 10px;
+}
+
+.card p {
+    font-size: 20px;
+    margin-bottom: 15px;
+}
+
+button {
+    background-color: #ff69b4;
+    color: white;
+    border: none;
+    padding: 12px 20px;
+    border-radius: 10px;
+    cursor: pointer;
+    font-size: 16px;
+}
+
+button:hover {
+    background-color: #ff1493;
+}
+
+footer {
+    background-color: #ffb6d9;
+    text-align: center;
+    padding: 20px;
+    margin-top: 30px;
+    border-radius: 50px;
+}
